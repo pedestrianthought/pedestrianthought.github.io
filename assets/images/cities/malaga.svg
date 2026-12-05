@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" role="img" aria-label="Stylised skyline of Malaga with hilltop castle, cathedral and palm">
+  <!-- Placeholder graphic: replace with your own artwork or photo for Malaga -->
+  <g fill="#6b4a2b">
+    <rect x="0" y="78" width="360" height="22"/>
+    <!-- Gibralfaro hill and castle -->
+    <polygon points="0,78 0,48 18,42 52,38 84,50 108,78"/>
+    <rect x="22" y="26" width="34" height="14"/><rect x="22" y="22" width="3" height="4"/><rect x="28" y="22" width="3" height="4"/><rect x="34" y="22" width="3" height="4"/><rect x="40" y="22" width="3" height="4"/><rect x="46" y="22" width="3" height="4"/><rect x="52" y="22" width="3" height="4"/>
+    <rect x="52" y="14" width="12" height="26"/><rect x="52" y="10" width="3" height="4"/><rect x="58" y="10" width="3" height="4"/>
+    <!-- Alcazaba walls and towers -->
+    <rect x="76" y="56" width="40" height="22"/><rect x="76" y="52" width="3" height="4"/><rect x="82" y="52" width="3" height="4"/><rect x="88" y="52" width="3" height="4"/><rect x="94" y="52" width="3" height="4"/><rect x="100" y="52" width="3" height="4"/><rect x="106" y="52" width="3" height="4"/><rect x="112" y="52" width="3" height="4"/>
+    <rect x="100" y="44" width="14" height="34"/><rect x="100" y="40" width="3" height="4"/><rect x="105" y="40" width="3" height="4"/><rect x="110" y="40" width="3" height="4"/>
+    <rect x="120" y="64" width="26" height="14"/>
+    <!-- Cathedral: nave, dome, and the single bell tower -->
+    <rect x="152" y="48" width="66" height="30"/>
+    <path d="M172 48 a15 15 0 0 1 30 0z"/>
+    <rect x="218" y="22" width="20" height="56"/>
+    <rect x="221" y="8" width="14" height="14"/>
+    <path d="M221 8 a7 7 0 0 1 14 0z"/>
+    <rect x="227" y="-2" width="2" height="6"/>
+    <!-- houses -->
+    <rect x="248" y="62" width="28" height="16"/>
+    <rect x="280" y="56" width="22" height="22"/>
+    <!-- palm -->
+    <rect x="316" y="48" width="3" height="30"/>
+    <!-- lighthouse -->
+    <rect x="338" y="46" width="9" height="32"/><rect x="337" y="40" width="11" height="6"/><polygon points="337,40 342.5,33 348,40"/>
+  </g>
+  <g fill="none" stroke="#6b4a2b" stroke-width="2.5" stroke-linecap="round">
+    <path d="M317.5 48 Q309 38 298 47 M317.5 48 Q326 38 337 47 M317.5 48 Q311 34 303 33 M317.5 48 Q324 34 332 33 M317.5 48 Q317.5 38 317.5 32"/>
+  </g>
+  <g fill="#f1e2b8">
+    <rect x="57" y="22" width="3" height="7"/><rect x="104" y="54" width="4" height="8"/>
+    <rect x="160" y="58" width="5" height="10"/><rect x="204" y="58" width="5" height="10"/><rect x="224" y="12" width="3" height="6"/>
+    <rect x="225" y="40" width="4" height="9"/><rect x="287" y="64" width="5" height="9"/>
+  </g>
+</svg>
