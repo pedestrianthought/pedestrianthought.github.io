@@ -17,6 +17,9 @@ author:
 
 github_username: pedestrianthought
 
+atom_feed:
+  hide: true
+
 paginate: 8
 paginate_path: /page:num/
 
@@ -25,7 +28,6 @@ plugins:
   - jekyll-include-cache
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-feed
 
 markdown: kramdown
 permalink: /:categories/:title/
