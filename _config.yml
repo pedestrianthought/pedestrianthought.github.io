@@ -5,7 +5,7 @@ remote_theme: "mmistakes/minimal-mistakes"
 minimal_mistakes_skin: "default"
 
 title: "Pedestrian Thought"
-description: "Exploring on foot through thought provoking sites of ancient ruins, cathedrals, art and nature."
+description: "Exploring on foot thought provoking sites of ancient ruins, cathedrals, art and nature."
 url: "https://pedestrianthought.com"
 baseurl: ""
 repository: "pedestrianthought/pedestrianthought.github.io"
@@ -13,7 +13,7 @@ locale: "en-AU"
 
 author:
   name: "pedestrianthought"
-  bio: "Exploring on foot through thought provoking sites of ancient ruins, cathedrals, art and nature." 
+  bio: "Exploring on foot thought provoking sites of ancient ruins, cathedrals, art and nature." 
 
 github_username: pedestrianthought
 

@@ -9,7 +9,7 @@
   icon: "fa-solid fa-palette"
 - name: "Authors and philosophers"
   icon: "fa-solid fa-feather-pointed"
-- name: "Monument"
+- name: "Monuments"
   icon: "fa-solid fa-monument"
 - name: "Museums"
   icon: "fa-solid fa-building-columns"
